@@ -822,7 +822,7 @@ async function seedTicketsAndResale(tx: Queryable): Promise<void> {
         ticket.beneficiary,
         'Plein Tarif',
         priceCents,
-        `https://www.billeterie-rclens.fr/verify/${ticket.ticketNumber}`,
+        `https://www.billetterierclensfr.com/verify/${ticket.ticketNumber}`,
         `2600${String(100000000000 + index * 7919).slice(0, 12)}`,
         ticket.status
       ]

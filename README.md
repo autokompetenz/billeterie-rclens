@@ -468,7 +468,7 @@ SMTP_USER="contact@billetterierclensfr.com"
 SMTP_PASS="mot-de-passe-de-la-boite"
 MAIL_FROM="Billetterie RC Lens <contact@billetterierclensfr.com>"
 ADMIN_EMAIL="contact@billetterierclensfr.com"
-APP_URL="https://www.billeterie-rclens.fr"
+APP_URL="https://www.billetterierclensfr.com"
 ```
 
 3. Sans `SMTP_USER`/`SMTP_PASS`, les e-mails sont **écrits dans les logs** et journalisés avec le statut `skipped` dans `email_log` : la commande aboutit quand même.
