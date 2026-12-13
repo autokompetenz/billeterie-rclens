@@ -49,7 +49,7 @@ function getTransporter(): Transporter | null {
 function mailFrom(): string {
   return (
     process.env.MAIL_FROM ||
-    `Billetterie RC Lens <${process.env.SMTP_USER || 'billetterie@rclens.fr'}>`
+    `Billetterie RC Lens <${process.env.SMTP_USER || 'contact@billetterierclensfr.com'}>`
   );
 }
 

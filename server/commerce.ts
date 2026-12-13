@@ -570,7 +570,7 @@ commerceRouter.post(
         ]
       );
 
-      const baseUrl = process.env.APP_URL || 'https://billetterie.rclens.fr';
+      const baseUrl = process.env.APP_URL || 'https://www.billeterie-rclens.fr';
       const createdTickets: TicketRow[] = [];
 
       for (let index = 0; index < drafts.length; index += 1) {

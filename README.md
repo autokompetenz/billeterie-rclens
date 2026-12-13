@@ -457,18 +457,18 @@ Variables d'environnement principales (voir `.env.example`) :
 
 ## E-mails SMTP Hostinger
 
-1. Dans hPanel Hostinger, créez la boîte `billetterie@votre-domaine.fr` (ou utilisez une boîte existante).
+1. Dans hPanel Hostinger, utilisez la boîte `contact@billetterierclensfr.com` (ou créez-la si nécessaire).
 2. Renseignez dans `.env` / Vercel :
 
 ```dotenv
 SMTP_HOST="smtp.hostinger.com"
 SMTP_PORT="465"
 SMTP_SECURE="true"
-SMTP_USER="billetterie@votre-domaine.fr"
+SMTP_USER="contact@billetterierclensfr.com"
 SMTP_PASS="mot-de-passe-de-la-boite"
-MAIL_FROM="Billetterie RC Lens <billetterie@votre-domaine.fr>"
-ADMIN_EMAIL="billetterie@votre-domaine.fr"
-APP_URL="https://votre-domaine.fr"
+MAIL_FROM="Billetterie RC Lens <contact@billetterierclensfr.com>"
+ADMIN_EMAIL="contact@billetterierclensfr.com"
+APP_URL="https://www.billeterie-rclens.fr"
 ```
 
 3. Sans `SMTP_USER`/`SMTP_PASS`, les e-mails sont **écrits dans les logs** et journalisés avec le statut `skipped` dans `email_log` : la commande aboutit quand même.
